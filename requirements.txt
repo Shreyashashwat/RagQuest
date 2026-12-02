@@ -1,0 +1,11 @@
+python-dotenv
+openai
+duckdb
+chromadb
+rank-bm25
+sentence-transformers
+pdfplumber
+python-docx
+langgraph
+langchain
+streamlit
